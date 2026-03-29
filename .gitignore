@@ -1,0 +1,4 @@
+site_dump/
+.vercel/
+node_modules/
+npm-debug.log*

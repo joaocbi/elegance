@@ -1,0 +1,9 @@
+{
+  "name": "missmoda-recovered",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Recovered local copy of the public Miss Moda Clone deployment",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
